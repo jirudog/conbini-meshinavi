@@ -1,0 +1,31 @@
+{
+  "identifier" : "B7E1C2A0-1111-4A2B-9C3D-000000000001",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : false,
+      "internalID" : "B7E1C2A0-1111-4A2B-9C3D-000000000002",
+      "localizations" : [
+        {
+          "description" : "症状から食材を探す・食事のふりかえり・健診の推移グラフが使えるようになります。買い切り（非消費型）です。",
+          "displayName" : "有料版（買い切り）",
+          "locale" : "ja_JP"
+        }
+      ],
+      "productID" : "com.frontier303.meshinavi.premium",
+      "referenceName" : "Premium Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "ja_JP",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

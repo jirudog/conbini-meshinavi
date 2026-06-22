@@ -1,0 +1,86 @@
+[
+  {
+    "id": "rep_kashipan",
+    "badHabitTitle": "菓子パンをやめたい",
+    "badFoodIds": ["kashipan"],
+    "replacementFoodIds": ["onigiri1", "boiledegg", "saladchicken", "plain_yogurt", "natto_maki"],
+    "explanation": "菓子パンは糖質と脂質が重なりやすいため、毎日の朝食には不向きです。まずは主食をおにぎりにして、たんぱく質を足す形に変えるのがおすすめです。"
+  },
+  {
+    "id": "rep_sweet_coffee",
+    "badHabitTitle": "甘い缶コーヒーをやめたい",
+    "badFoodIds": ["sweet_can_coffee"],
+    "replacementFoodIds": ["black_coffee", "tea", "water", "sparkling_water"],
+    "explanation": "加糖缶コーヒーは糖質が多く、1日に何本も飲むと負担が大きくなりやすいです。無糖コーヒーやお茶に置き換えるだけでも、毎日の糖質をかなり減らせます。"
+  },
+  {
+    "id": "rep_redbull",
+    "badHabitTitle": "普通のレッドブルを見直したい",
+    "badFoodIds": ["redbull"],
+    "replacementFoodIds": ["zero_redbull", "black_coffee", "tea"],
+    "explanation": "普通のレッドブルには糖質があります。飲むなら糖質ゼロタイプにし、できれば毎日ではなく眠気が強い日だけにするのがおすすめです。カフェインの摂りすぎにも注意してください。"
+  },
+  {
+    "id": "rep_ramen",
+    "badHabitTitle": "ラーメンを減らしたい",
+    "badFoodIds": ["ramen"],
+    "replacementFoodIds": ["zarusoba", "mochimugi", "saladchicken", "kaiso_salad"],
+    "explanation": "ラーメンは糖質・脂質・塩分が重なりやすい食品です。麺を食べたい日はざるそばにして、たんぱく質と海藻を足すと選びやすくなります。スープは飲み切らないのがおすすめです。"
+  },
+  {
+    "id": "rep_cupmen",
+    "badHabitTitle": "カップ麺を減らしたい",
+    "badFoodIds": ["cupmen"],
+    "replacementFoodIds": ["mochimugi", "saladchicken", "kaiso_salad", "zarusoba"],
+    "explanation": "カップ麺は手軽ですが、糖質・脂質・塩分が多くなりやすいです。もち麦おにぎり＋サラダチキン＋海藻サラダなど、手軽さを保ちつつバランスの取れる形に置き換えるのがおすすめです。"
+  },
+  {
+    "id": "rep_katsudon",
+    "badHabitTitle": "カツ丼を減らしたい",
+    "badFoodIds": ["katsudon"],
+    "replacementFoodIds": ["mochimugi", "saladchicken", "kaiso_salad", "miso_soup"],
+    "explanation": "カツ丼は糖質と脂質が多くなりやすい丼ものです。もち麦おにぎり1個＋サラダチキン＋海藻サラダ＋味噌汁にすると、満足感を保ちつつ負担を抑えやすくなります。"
+  },
+  {
+    "id": "rep_icecream",
+    "badHabitTitle": "アイスを減らしたい",
+    "badFoodIds": ["icecream"],
+    "replacementFoodIds": ["plain_yogurt", "zero_kanten", "high_cacao", "greek_yogurt"],
+    "explanation": "アイスは糖質と脂質が多い間食です。無糖ヨーグルトやゼロカロリー寒天ゼリーに置き換えると、甘いものの満足感を保ちつつ糖質を減らしやすくなります。"
+  },
+  {
+    "id": "rep_chocolate",
+    "badHabitTitle": "チョコを減らしたい",
+    "badFoodIds": ["chocolate", "choco_snack"],
+    "replacementFoodIds": ["high_cacao", "nuts_small", "plain_yogurt"],
+    "explanation": "甘いチョコ菓子は糖質と脂質が多くなりやすいです。食べるなら高カカオチョコを少量にするか、ナッツ少量・無糖ヨーグルトに置き換えるのがおすすめです。"
+  },
+  {
+    "id": "rep_conbini_lunch",
+    "badHabitTitle": "コンビニ昼食を改善したい",
+    "badFoodIds": ["cupmen", "katsudon", "karaage"],
+    "replacementFoodIds": ["mochimugi", "saladchicken", "kaiso_salad", "saba_can"],
+    "explanation": "コンビニ昼食は、麺・丼・揚げ物に偏りやすいです。もち麦おにぎり＋サラダチキン＋海藻サラダや、サバ缶＋おにぎり＋カット野菜のように、主食を控えめにしてたんぱく質と野菜を足す形に変えるのがおすすめです。"
+  },
+  {
+    "id": "rep_driving_snack",
+    "badHabitTitle": "運転中の間食を改善したい",
+    "badFoodIds": ["icecream", "chocolate", "potatochips", "sweet_can_coffee"],
+    "replacementFoodIds": ["boiledegg", "edamame", "tea", "sparkling_water", "zero_konnyaku"],
+    "explanation": "運転中は口寂しさで甘いものに流れやすいです。ゆで卵・枝豆・無糖炭酸水・お茶などに置き換えると、間食の糖質を減らしやすくなります。こんにゃくゼリーは運転中ではなく停車中によく噛んで食べてください。"
+  },
+  {
+    "id": "rep_dressing",
+    "badHabitTitle": "ドレッシングを見直したい",
+    "badFoodIds": ["goma_dressing", "caesar", "mayo"],
+    "replacementFoodIds": ["nonoil_shiso", "ponzu", "vinegar_soy", "lemon_pepper"],
+    "explanation": "ごまドレッシング、シーザー、マヨネーズは脂質が増えやすいです。ノンオイル青じそ、ポン酢、酢＋しょうゆ少量、レモン＋黒こしょうに置き換えると、脂質を抑えやすくなります。"
+  },
+  {
+    "id": "rep_cheap_salad",
+    "badHabitTitle": "サラダを安く用意したい",
+    "badFoodIds": [],
+    "replacementFoodIds": ["cut_vegetables", "frozen_broccoli", "dried_wakame", "homemade_saladchicken"],
+    "explanation": "コンビニサラダより、スーパーのカット野菜や冷凍ブロッコリー、乾燥わかめ、自作サラダチキンの方が安く済みやすく、続けやすいです。大型冷凍庫があれば、冷凍ブロッコリーや鶏むね肉のまとめ買いも相性がよいです。"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "set_morning_safe",
+    "title": "朝コンビニ安全セット",
+    "scene": "morning",
+    "rating": "recommend",
+    "foodItemIds": ["onigiri1", "boiledegg", "plain_yogurt", "tea"],
+    "description": "菓子パンや甘い缶コーヒーを避けたい朝に使いやすい組み合わせです。糖質だけに偏らず、たんぱく質も足せます。",
+    "caution": null,
+    "replacementPoint": "菓子パン2個＋加糖缶コーヒーから、この形に変えるだけで糖質をかなり減らせます。"
+  },
+  {
+    "id": "set_morning_protein",
+    "title": "朝コンビニたんぱく質セット",
+    "scene": "morning",
+    "rating": "recommend",
+    "foodItemIds": ["onigiri1", "saladchicken", "miso_soup", "tea"],
+    "description": "運転仕事で昼まで空腹になりにくくしたい人向けです。",
+    "caution": null,
+    "replacementPoint": "たんぱく質を足すと腹持ちがよく、間食の菓子パンを減らしやすくなります。"
+  },
+  {
+    "id": "set_lunch_basic",
+    "title": "昼コンビニ基本セット",
+    "scene": "lunch",
+    "rating": "recommend",
+    "foodItemIds": ["mochimugi", "saladchicken", "kaiso_salad", "miso_soup"],
+    "description": "ラーメンやカツ丼の置き換えとして使いやすい基本セットです。",
+    "caution": null,
+    "replacementPoint": "ラーメン・カツ丼・カップ麺の代わりに、まずこのセットを試してみてください。"
+  },
+  {
+    "id": "set_lunch_fish",
+    "title": "昼コンビニ魚セット",
+    "scene": "lunch",
+    "rating": "recommend",
+    "foodItemIds": ["sake_onigiri", "saba_can", "cut_vegetables", "tea"],
+    "description": "魚を取り入れたい日に使えるセットです。塩分には注意してください。",
+    "caution": "塩分には注意してください。",
+    "replacementPoint": "丼ものや揚げ物の代わりに、魚と野菜を中心にできます。"
+  },
+  {
+    "id": "set_noodle_day",
+    "title": "麺を食べたい日セット",
+    "scene": "lunch",
+    "rating": "ok",
+    "foodItemIds": ["zarusoba", "boiledegg", "kaiso_salad", "tea"],
+    "description": "麺を食べたい日に、ラーメンやカップ麺よりは選びやすい組み合わせです。つゆは飲み切らないことを推奨します。",
+    "caution": "つゆは飲み切らないことを推奨します。",
+    "replacementPoint": "ラーメンやカップ麺の代わりに、ざるそば＋たんぱく質＋海藻に。"
+  },
+  {
+    "id": "set_snack_swap",
+    "title": "間食置き換えセット",
+    "scene": "snack",
+    "rating": "recommend",
+    "foodItemIds": ["plain_yogurt", "zero_kanten", "edamame", "sparkling_water"],
+    "description": "アイスやチョコが欲しくなったときの置き換え候補です。",
+    "caution": "ゼロカロリーでも食べすぎないようにしてください。",
+    "replacementPoint": "アイス・チョコ・甘い飲み物から、この形に置き換えられます。"
+  },
+  {
+    "id": "set_supermarket",
+    "title": "スーパー活用セット",
+    "scene": "supermarket",
+    "rating": "recommend",
+    "foodItemIds": ["cut_vegetables", "frozen_broccoli", "dried_wakame", "homemade_saladchicken", "nonoil_shiso"],
+    "description": "コンビニサラダよりコストを抑えたい人向けのセットです。",
+    "caution": "ドレッシングはノンオイル系を少量に。",
+    "replacementPoint": "コンビニサラダより、カット野菜＋自作サラダチキンの方が安く済みやすいです。"
+  },
+  {
+    "id": "set_light_meal",
+    "title": "おやつとして食べる軽食セット",
+    "scene": "snack",
+    "rating": "recommend",
+    "foodItemIds": ["boiledegg", "edamame", "tea"],
+    "description": "食事量が少なすぎる日に、反動で菓子パンやアイスに行かないための軽い補給です。",
+    "caution": null,
+    "replacementPoint": "極端に食事を抜くと反動が出やすいので、軽くたんぱく質を補給します。"
+  },
+  {
+    "id": "set_sweet_day",
+    "title": "どうしても甘いものが欲しい日セット",
+    "scene": "snack",
+    "rating": "ok",
+    "foodItemIds": ["zero_kanten", "plain_yogurt", "black_coffee"],
+    "description": "アイスやチョコの代替です。ただし、ゼロカロリーでも食べすぎないようにしてください。",
+    "caution": "ゼロカロリーでも食べすぎないようにしてください。",
+    "replacementPoint": "アイスやチョコの代わりに、甘さ控えめの組み合わせに。"
+  },
+  {
+    "id": "set_drink_basic",
+    "title": "飲み物おすすめセット",
+    "scene": "drink",
+    "rating": "recommend",
+    "foodItemIds": ["water", "tea", "black_coffee", "sparkling_water"],
+    "description": "加糖缶コーヒー・甘いエナジードリンク・ジュースの代わりに選びたい無糖の飲み物です。",
+    "caution": "無糖でもカフェインの摂りすぎには注意してください。",
+    "replacementPoint": "甘い飲み物をやめるだけで、毎日の糖質を大きく減らせます。"
+  },
+  {
+    "id": "set_eatout",
+    "title": "外食で選ぶならセット",
+    "scene": "eatingOut",
+    "rating": "ok",
+    "foodItemIds": ["zarusoba", "yakizake", "kaiso_salad", "tea"],
+    "description": "外食でも、定食や麺＋魚＋野菜の形を選ぶと、丼ものや揚げ物よりは負担を抑えやすいです。",
+    "caution": "ごはんは大盛りにせず、汁物の塩分にも注意してください。",
+    "replacementPoint": "ラーメン・カツ丼・大盛りカレーの代わりに、魚定食やそば中心に。"
+  }
+]

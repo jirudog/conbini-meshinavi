@@ -1,0 +1,18 @@
+# Xcode / build artifacts
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# XcodeGen で生成（project.yml から再生成可能）
+MeshiNavi.xcodeproj/
+
+# macOS
+.DS_Store
+
+# CocoaPods / SPM (将来用)
+Pods/
+.swiftpm/
+
+# Claude Code ローカル設定
+.claude/
